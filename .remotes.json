@@ -1,5 +1,11 @@
 [
   {
+    "package": "geozarr",
+    "url": "https://github.com/R-CF/geozarr",
+    "via": ["ncdfCF"],
+    "from": "ncdfCF"
+  },
+  {
     "package": "zarr",
     "url": "https://github.com/R-CF/zarr",
     "via": ["geozarr"],
@@ -8,7 +14,7 @@
   {
     "package": "zarr",
     "url": "https://github.com/R-CF/zarr",
-    "via": ["ncdfCF", "zarr.conventions"],
+    "via": ["ncdfCF", "geozarr"],
     "from": "ncdfCF"
   },
   {
