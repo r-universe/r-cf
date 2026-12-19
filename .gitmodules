@@ -14,3 +14,7 @@
 [submodule "zarr"]
 	path = zarr
 	url = https://github.com/r-cf/zarr
+[submodule "zarr.conventions"]
+	path = zarr.conventions
+	url = https://github.com/R-CF/zarr.conventions
+	registered = false

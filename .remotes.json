@@ -1,0 +1,14 @@
+[
+  {
+    "package": "zarr",
+    "url": "https://github.com/R-CF/zarr",
+    "via": ["ncdfCF", "zarr.conventions"],
+    "from": "ncdfCF"
+  },
+  {
+    "package": "zarr.conventions",
+    "url": "https://github.com/R-CF/zarr.conventions",
+    "via": ["ncdfCF"],
+    "from": "ncdfCF"
+  }
+]
